@@ -96,3 +96,4 @@ $$Reward = \frac{k_{efficiency}}{distance} + k_{ethics} \times \left( \frac{EIPS
 
 ---
 *EthoSync: Because some deliveries shouldn't have to wait.*
+# team_ititans
